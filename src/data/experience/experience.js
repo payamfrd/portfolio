@@ -1,10 +1,36 @@
 export const experiences = [
   {
+    id: "iooc-cctv-maintenance",
+
+    company: {
+      en: "Mahan Company — IOOC(Iranian Offshore Oil Co.) Project",
+      fa: "شرکت ماهان — پروژه شرکت نفت فلات قاره ایران",
+    },
+
+    role: {
+      en: "Network & CCTV Maintenance Specialist",
+      fa: "کارشناس نگهداری شبکه و دوربین مداربسته",
+    },
+
+    period: {
+      en: "October 17 – November 21, 2026",
+      fa: "۲۵ مهر ۱۴۰۵ – ۳۰ آبان ۱۴۰۵",
+    },
+
+    dateTime: "2026-10-17",
+
+    description: {
+      en: "Worked on Network and CCTV infrastructure maintenance at the Iranian Offshore Oil Company (IOOC) project in Bushehr. Responsibilities included updating and applying security configurations to surveillance cameras, testing and troubleshooting Tiandy IP and analog cameras, identifying and replacing faulty network switches, network cabling, monitoring network performance, rack organization, and maintaining CCTV and network infrastructure reliability.",
+
+      fa: "فعالیت در پروژه نگهداری و پشتیبانی زیرساخت شبکه و سیستم‌های نظارت تصویری شرکت نفت فلات قاره ایران (IOOC) در بوشهر. مسئولیت‌ها شامل به‌روزرسانی و اعمال تنظیمات امنیتی دوربین‌های مداربسته، تست و عیب‌یابی دوربین‌های IP و آنالوگ Tiandy، شناسایی و تعویض سوئیچ‌های شبکه معیوب، کابل‌کشی شبکه، مانیتورینگ عملکرد شبکه، آرایش و سامان‌دهی رک و نگهداری زیرساخت شبکه و دوربین مداربسته بود.",
+    },
+  },
+  {
     id: "pasargad-100",
 
     company: {
-      en: "Arshia Elka — Pasargad 100 Drilling Rig",
-      fa: "ارشیا الکا — سکوی حفاری پاسارگاد ۱۰۰",
+      en: "Arshia Elka Company — Pasargad 100 Drilling Rig",
+      fa: "شرکت ارشیا الکا — پروژه سکوی حفاری پاسارگاد ۱۰۰",
     },
 
     role: {

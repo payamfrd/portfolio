@@ -189,6 +189,11 @@
       "description": "Reusable autocomplete input component with inline suggestions.",
       "fullDescription": "A reusable React autocomplete component with inline suggestions and keyboard navigation designed for a smooth and accessible user input experience."
     },
+    "iooc-cctv-network-maintenance": {
+      "title": "Network & CCTV Maintenance — Iranian Offshore Oil Company (IOOC)",
+      "description": "Network support and CCTV maintenance project at the Iranian Offshore Oil Company (IOOC) in Bushehr, focusing on camera security configuration, troubleshooting, network monitoring and infrastructure maintenance.",
+      "fullDescription": "A Network and CCTV infrastructure maintenance project at the Iranian Offshore Oil Company (IOOC) in Bushehr, Iran. Responsibilities included updating and applying security configurations to surveillance cameras, testing and troubleshooting Tiandy IP and analog cameras, identifying and replacing faulty network switches, network cabling, monitoring network performance, rack organization, and maintaining the reliability of the CCTV and network infrastructure."
+    },
 
     "features": {
       "responsive-design": "Responsive Design",
@@ -238,7 +243,14 @@
       "cctv-installation": "CCTV Installation",
       "cctv-configuration": "CCTV Configuration",
       "system-testing": "System Testing",
-      "network-troubleshooting": "Network Troubleshooting"
+      "network-troubleshooting": "Network Troubleshooting",
+   
+      "camera-maintenance": "CCTV Camera Maintenance",
+      "camera-security-configuration": "Camera Security Configuration",
+      "ip-analog-camera-testing": "IP & Analog Camera Testing",
+      "faulty-switch-replacement": "Faulty Network Switch Replacement",
+      "network-monitoring": "Network Monitoring",
+      "rack-organization": "Rack Organization"
     }
   },
   "certificates": {
