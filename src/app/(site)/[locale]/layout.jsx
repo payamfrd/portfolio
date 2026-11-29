@@ -97,7 +97,7 @@ export async function generateMetadata({ params }) {
 
       images: [
         {
-          url: `${SITE_URL}/og-image.png`,
+          url: `${SITE_URL}/og-image.webp`,
           width: 1200,
           height: 630,
           alt: "Mohammadmehdi Fard Portfolio",
@@ -109,7 +109,7 @@ export async function generateMetadata({ params }) {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}/og-image.png`],
+      images: [`${SITE_URL}/og-image.webp`],
     },
 
     robots: {
