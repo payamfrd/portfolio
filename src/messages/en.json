@@ -194,6 +194,11 @@
       "description": "Network support and CCTV maintenance project at the Iranian Offshore Oil Company (IOOC) in Bushehr, focusing on camera security configuration, troubleshooting, network monitoring and infrastructure maintenance.",
       "fullDescription": "A Network and CCTV infrastructure maintenance project at the Iranian Offshore Oil Company (IOOC) in Bushehr, Iran. Responsibilities included updating and applying security configurations to surveillance cameras, testing and troubleshooting Tiandy IP and analog cameras, identifying and replacing faulty network switches, network cabling, monitoring network performance, rack organization, and maintaining the reliability of the CCTV and network infrastructure."
     },
+    "sahar-2-network-infrastructure": {
+      "title": "Sahar 2 Drilling Platform – Network Infrastructure Assessment",
+      "description": "Network infrastructure supervision, preliminary network design, rack organization, paging system inspection, and troubleshooting of client systems and office automation at North Drilling Company's Sahar 2 Drilling Platform.",
+      "fullDescription": "Worked on the North Drilling Company project at Sahar 2 Drilling Platform, located west of Khark Island, through Kimia Maharat Sanati Siraf. Responsibilities included network infrastructure supervision, assessment of the existing network and preliminary network design, rack organization, paging system inspection and assessment, troubleshooting client-side system issues, and investigating performance and response-time problems in the office automation system."
+    },
 
     "features": {
       "responsive-design": "Responsive Design",
@@ -244,13 +249,21 @@
       "cctv-configuration": "CCTV Configuration",
       "system-testing": "System Testing",
       "network-troubleshooting": "Network Troubleshooting",
-   
+
       "camera-maintenance": "CCTV Camera Maintenance",
       "camera-security-configuration": "Camera Security Configuration",
       "ip-analog-camera-testing": "IP & Analog Camera Testing",
       "faulty-switch-replacement": "Faulty Network Switch Replacement",
       "network-monitoring": "Network Monitoring",
-      "rack-organization": "Rack Organization"
+      "rack-organization": "Rack Organization",
+
+      "network-assessment": "Network Infrastructure Assessment",
+      "network-improvement-planning": "Network Assessment & Improvement Planning",
+      "networks-cabling": "Network Cabling Requirements",
+      "access-point-planning-installation": "Access Point Placement & Installation",
+      "paging-system-inspection": "Paging System Inspection",
+      "client-troubleshooting": "Client System Troubleshooting",
+      "office-automation-troubleshooting": "Office Automation Troubleshooting"
     }
   },
   "certificates": {

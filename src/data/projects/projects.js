@@ -310,6 +310,42 @@ const projects = [
     github: null,
     demo: null,
   },
+  {
+    id: 14,
+    slug: "sahar-2-network-infrastructure",
+    featured: true,
+    category: "networkAndSecurity",
+    year: "2026",
+    status: "completed",
+    image: "/projects/Sahar2.webp",
+    icon: "building",
+
+    technologies: [
+      "Network Infrastructure",
+      "Network Assessment",
+      "Network Improvement Planning",
+      "Network Cabling",
+      "Wireless Access Points",
+      "Rack Management",
+      "Paging System",
+      "Client Troubleshooting",
+      "Office Automation",
+    ],
+
+    features: [
+      "network-assessment",
+      "network-improvement-planning",
+      "networks-cabling",
+      "access-point-planning-installation",
+      "rack-organization",
+      "paging-system-inspection",
+      "client-troubleshooting",
+      "office-automation-troubleshooting",
+    ],
+
+    github: null,
+    demo: null,
+  },
 ];
 
 export default projects;

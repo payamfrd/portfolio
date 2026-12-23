@@ -1,5 +1,31 @@
 export const experiences = [
   {
+    id: "sahar-2-network-infrastructure",
+
+    company: {
+      en: "Kimia Maharat Sanati Siraf — North Drilling Company Project (NDCO)",
+      fa: "شرکت کیمیا مهارت صنعتی سیراف — پروژه شرکت حفاری شمال",
+    },
+
+    role: {
+      en: "Network & Infrastructure Specialist",
+      fa: "کارشناس شبکه و زیرساخت",
+    },
+
+    period: {
+      en: "December 2026",
+      fa: "آذر ۱۴۰۵",
+    },
+
+    dateTime: "2026-11-22",
+
+    description: {
+      en: "Worked on the North Drilling Company project at Sahar 2 Drilling Platform, located west of Khark Island, through Kimia Maharat Sanati Siraf. Responsibilities included supervising network infrastructure, assessing the existing network and preparing a preliminary improvement plan covering required cabling, access point placement and installation, and rack organization. Additional duties included inspecting the paging system, troubleshooting client-side system issues, and investigating performance problems in the office automation system.",
+
+      fa: "فعالیت در پروژه شرکت حفاری شمال در سکوی حفاری سحر ۲، واقع در غرب جزیره خارک، از طریق شرکت پیمانکاری کیمیا مهارت صنعتی سیراف. مسئولیت‌ها شامل نظارت بر زیرساخت شبکه، بررسی وضعیت موجود و تهیه طرح اولیه اصلاح و بهبود شبکه، شامل نیازسنجی کابل‌کشی، جانمایی و نصب اکسس‌پوینت‌ها و سامان‌دهی و آرایش رک بود. همچنین بررسی سیستم پیجینگ، رفع مشکلات سیستمی کلاینت‌ها و بررسی و عیب‌یابی مشکلات کندی سامانه اتوماسیون اداری را بر عهده داشتم.",
+    },
+  },
+  {
     id: "iooc-cctv-maintenance",
 
     company: {
